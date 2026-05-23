@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой первый JS Проект</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Оформление заказа</h2>
+        <p>Покупатель: <strong id="user-name">Загрузка...</strong></p>
+        <p>Бонусы: <span id="user-bonuses">0</span></p>
+        <hr>
+        <p>Товары в корзине: <span id="cart-items">400₽, 1000₽, 600₽</span></p>
+
+        <!-- Новое поле и кнопка добавления -->
+        <div class="input-block">
+            <input type="number" id="product-price" placeholder="Цена товара, ₽">
+            <button id="add-btn">Добавить</button>
+        </div>
+
+        <!-- Старая кнопка расчёта стоимости -->
+        <button id="calc-btn">Рассчитать стоимость</button>
+        
+        <!-- Сюда мы выведем результат -->
+        <h3 class="total">Итого к оплате: <span id="final-price">---</span></h3>
+    </div>
+
+    <!-- Подключаем наш скрипт -->
+    <script src="app.js"></script>
+</body>
+</html>
